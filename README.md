@@ -48,7 +48,7 @@
 </p>
 
 <h3 align="center">📊 GitHub Analytics</h3>
-<p align="center"><sub>Live stats, coding streaks, language breakdown & contribution activity</sub></p>
+<p align="center"><sub>Live stats, coding streaks & language breakdown</sub></p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Rudra-Prasad-Rout&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=12&margin-h=10" alt="GitHub Trophies" />
@@ -61,15 +61,6 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-Prasad-Rout&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" height="185" alt="GitHub Streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rudra-Prasad-Rout&theme=tokyonight&utcOffset=5.5" height="185" alt="Productive Time" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rudra-Prasad-Rout&theme=tokyonight" width="96%" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rudra-Prasad-Rout&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true&radius=12&custom_title=Contribution%20Activity%20Graph" width="96%" alt="Contribution Activity Graph" />
 </p>
 
 <!-- Footer Wave -->
