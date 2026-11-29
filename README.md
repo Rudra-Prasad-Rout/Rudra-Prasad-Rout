@@ -9,15 +9,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Rudra-Prasad-Rout">
-    <img src="https://komarev.com/ghpvc/?username=Rudra-Prasad-Rout&label=PROFILE%20VIEWS&color=38bdf8&style=for-the-badge" alt="Profile views" />
-  </a>
-  <a href="mailto:rudraprasadrout6476@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-rudraprasadrout6476%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
-  </a>
-</p>
-
 ---
 
 ### 🧑‍💻 About Me
@@ -41,16 +32,6 @@
   <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
   <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
-</p>
-
----
-
-### 🚀 Featured Project
-
-<p align="center">
-  <a href="https://github.com/Rudra-Prasad-Rout/Skill-Matcher">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rudra-Prasad-Rout&repo=Skill-Matcher&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="Skill-Matcher Repo Card" />
-  </a>
 </p>
 
 ---
