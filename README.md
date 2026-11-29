@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=ITER%2C+SOA+College+%E2%80%A2+Bhubaneswar;Exploring+HTML%2C+CSS%2C+JavaScript%2C+Python+%26+Java;Building+clean+web+experiences+%26+learning+every+day" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=ITER%2C+SOA+College+%E2%80%A2+Bhubaneswar;Exploring+HTML%2C+CSS%2C+JavaScript%2C+Python+%26+Java;Building+clean+web+experiences+%26+learning+every+day" alt="Typing SVG" />
   </a>
 </p>
 
