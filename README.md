@@ -11,16 +11,23 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
 
-### 🧑‍💻 About Me
+<h3 align="center">🧑‍💻 About Me</h3>
 
-- 🎓 Student at **ITER, SOA College**, Bhubaneswar
-- 🌱 **Still currently learning:** Web Development (`HTML`, `CSS`, `JavaScript`), `Python`, and `Java`
+<p align="center">
+  🎓 Student at <b>ITER, SOA College</b>, Bhubaneswar<br/>
+  🌱 <b>Still currently learning:</b> Web Development (<code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>), <code>Python</code>, and <code>Java</code>
+</p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
 
-### ⚡ Tech Stack
+<h3 align="center">⚡ Tech Stack</h3>
+<p align="center"><sub>Languages & tools I build and learn with</sub></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,py,java,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
@@ -36,9 +43,12 @@
   <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
 
-### 📊 GitHub Analytics
+<h3 align="center">📊 GitHub Analytics</h3>
+<p align="center"><sub>Live stats, coding streaks, language breakdown & contribution activity</sub></p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Rudra-Prasad-Rout&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=12&margin-h=10" alt="GitHub Trophies" />
@@ -52,6 +62,10 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-Prasad-Rout&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" height="185" alt="GitHub Streak" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Rudra-Prasad-Rout&theme=tokyonight&utcOffset=5.5" height="185" alt="Productive Time" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rudra-Prasad-Rout&theme=tokyonight" width="96%" alt="Profile Details" />
 </p>
 
 <p align="center">
