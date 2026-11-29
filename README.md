@@ -41,12 +41,16 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rudra-Prasad-Rout&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-Prasad-Rout&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" height="175" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Rudra-Prasad-Rout&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&ring_color=38BDF8" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-Prasad-Rout&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" height="180" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rudra-Prasad-Rout&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rudra-Prasad-Rout&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rudra-Prasad-Rout&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true&radius=12&custom_title=Contribution%20Activity%20Graph" width="95%" alt="Contribution Activity Graph" />
 </p>
 
 <!-- Footer Wave -->
