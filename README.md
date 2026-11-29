@@ -1,6 +1,6 @@
-<!-- Coding Banner -->
+<!-- Animated Coding Banner -->
 <p align="center">
-  <img src="./assets/coding-banner.jpg" width="100%" alt="Rudra Prasad Rout - Coding Banner" />
+  <img src="./assets/coding-banner.gif" width="100%" alt="Rudra Prasad Rout - Animated Coding Banner" />
 </p>
 
 <p align="center">
