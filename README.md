@@ -1,53 +1,54 @@
-<!-- Header Wave -->
+<!-- NOTHING OS // PROFILE HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=180&section=header&text=Rudra%20Prasad%20Rout&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=I%20build%20things%20because%20I%20can%27t%20just%20leave%20them%20alone&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0A,100:0A0A0A&height=130&section=header&text=RUDRA%20PRASAD%20ROUT&fontSize=36&fontColor=FFFFFF&fontAlignY=42&desc=I%20BUILD%20THINGS%20BECAUSE%20I%20CAN%27T%20JUST%20LEAVE%20THEM%20ALONE&descAlignY=68&descSize=13&descColor=D71921" width="100%" alt="Nothing Style Header" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=ITER%2C+SOA+College+%E2%80%A2+Bhubaneswar;Exploring+HTML%2C+CSS%2C+JavaScript%2C+Python+%26+Java;Building+clean+web+experiences+%26+learning+every+day" alt="Typing SVG" />
-  </a>
-</p>
-
----
-
-### 🧑‍💻 About Me
-
-- 🎓 Student at **ITER, SOA College**, Bhubaneswar
-- 🌱 **Still currently learning:** Web Development (`HTML`, `CSS`, `JavaScript`), `Python`, and `Java`
-
----
-
-### ⚡ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,java,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=400&size=15&duration=3000&pause=1000&color=D71921&center=true&vCenter=true&width=520&lines=%5B+ITER%2C+SOA+COLLEGE+%E2%80%A2+BHUBANESWAR+%5D;%5B+LEARNING%3A+HTML+%2F+CSS+%2F+JS+%2F+PYTHON+%2F+JAVA+%5D;%5B+STATUS%3A+BUILDING+%26+ITERATING+%5D" alt="Nothing Monospace Typing" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0f172a?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-  <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
+  <code>● ● ● ● ○ ○ ○ ○</code>
 </p>
 
 ---
 
-### 📊 GitHub Analytics
+### `[ 01 // ABOUT ]`
+
+```yaml
+IDENTITY   : Rudra Prasad Rout
+INSTITUTE  : ITER, SOA College — Bhubaneswar
+LEARNING   : HTML, CSS, JavaScript, Python, Java
+MINDSET    : Still currently learning & building
+```
+
+---
+
+### `[ 02 // TECH STACK ]`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rudra-Prasad-Rout&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-Prasad-Rout&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" height="175" alt="GitHub Streak" />
+  <img src="https://img.shields.io/badge/HTML5-0A0A0A?style=for-the-badge&logo=html5&logoColor=FFFFFF" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0A0A0A?style=for-the-badge&logo=css3&logoColor=FFFFFF" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-0A0A0A?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PYTHON-0A0A0A?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python" />
+  <img src="https://img.shields.io/badge/JAVA-0A0A0A?style=for-the-badge&logo=openjdk&logoColor=FFFFFF" alt="Java" />
+  <img src="https://img.shields.io/badge/GIT-0A0A0A?style=for-the-badge&logo=git&logoColor=D71921" alt="Git" />
+  <img src="https://img.shields.io/badge/GITHUB-0A0A0A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+</p>
+
+---
+
+### `[ 03 // TELEMETRY ]`
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rudra-Prasad-Rout&show_icons=true&bg_color=0A0A0A&title_color=FFFFFF&text_color=A1A1AA&icon_color=D71921&border_color=262626&hide_border=false" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-Prasad-Rout&background=0A0A0A&border=262626&stroke=262626&ring=D71921&fire=D71921&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D71921&sideLabels=A1A1AA&dates=71717A" height="175" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rudra-Prasad-Rout&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rudra-Prasad-Rout&layout=compact&bg_color=0A0A0A&title_color=FFFFFF&text_color=A1A1AA&border_color=262626&hide_border=false" alt="Top Languages" />
 </p>
 
-<!-- Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e293b,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <code>○ ○ ○ ○ ● ● ● ●</code>
 </p>
