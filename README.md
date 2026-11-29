@@ -1,6 +1,6 @@
-<!-- Header Wave -->
+<!-- Animated Coding Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=180&section=header&text=Rudra%20Prasad%20Rout&fontSize=42&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=I%20build%20things%20because%20I%20can%27t%20just%20leave%20them%20alone&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+  <img src="./assets/coding-banner.svg" width="100%" alt="Rudra Prasad Rout - Animated Coding Banner" />
 </p>
 
 <p align="center">
