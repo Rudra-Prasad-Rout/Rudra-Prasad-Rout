@@ -33,7 +33,6 @@
 ### 🚀 Featured Projects
 
 - **[Skill-Matcher](https://github.com/Rudra-Prasad-Rout/Skill-Matcher)** — HTML-based web project.
-- **[my_own_ai_assistant](https://github.com/Rudra-Prasad-Rout/my_own_ai_assistant)** — Personal AI assistant project.
 
 ---
 
