@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=ITER%2C+SOA+College+%E2%80%A2+Bhubaneswar;Exploring+HTML%2C+CSS%2C+JavaScript%2C+Python+%26+Java;Building+clean+web+experiences+%26+learning+every+day" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=ITER%2C+SOA+College+%E2%80%A2+Bhubaneswar;HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+Verilog;Building+web+apps%2C+software+%26+digital+logic+circuits" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,7 +19,8 @@
 
 <p align="center">
   🎓 Student at <b>ITER, SOA College</b>, Bhubaneswar<br/>
-  🌱 <b>Still currently learning:</b> Web Development (<code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>), <code>Python</code>, and <code>Java</code>
+  🛠️ <i>"I build things because I can't just leave them alone"</i><br/>
+  🌱 <b>Still currently learning:</b> Web Development (<code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>), <code>Python</code>, <code>Java</code> &amp; Digital Logic (<code>Verilog</code>)
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 </p>
 
 <h3 align="center">⚡ Tech Stack</h3>
-<p align="center"><sub>Languages & tools I build and learn with</sub></p>
+<p align="center"><sub>Software, web & hardware description languages I build with</sub></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,py,java,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
@@ -39,8 +40,25 @@
   <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/HDL-Verilog-0f172a?style=for-the-badge&labelColor=38BDF8&color=0f172a" alt="Verilog" />
   <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+<h3 align="center">🚀 Public Repositories</h3>
+<p align="center"><sub>From web projects to Verilog digital logic</sub></p>
+
+<p align="center">
+  <a href="https://github.com/Rudra-Prasad-Rout/binary_difference_calculator">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rudra-Prasad-Rout&repo=binary_difference_calculator&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="binary_difference_calculator" />
+  </a>
+  <a href="https://github.com/Rudra-Prasad-Rout/Skill-Matcher">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rudra-Prasad-Rout&repo=Skill-Matcher&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="Skill-Matcher" />
+  </a>
 </p>
 
 <p align="center">
