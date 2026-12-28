@@ -66,7 +66,11 @@
 </p>
 
 <h3 align="center">📊 GitHub Analytics</h3>
-<p align="center"><sub>Live stats, coding streaks & language breakdown</sub></p>
+<p align="center"><sub>3D contribution graph, live stats, coding streaks & language breakdown</sub></p>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="96%" alt="3D Contribution Graph" />
+</p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Rudra-Prasad-Rout&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=12&margin-h=10" alt="GitHub Trophies" />
