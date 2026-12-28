@@ -19,15 +19,6 @@
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
 
-<!-- Custom Developer Bento Dashboard -->
-<p align="center">
-  <img src="./assets/dev-dashboard.svg" width="100%" alt="Rudra Developer Dashboard" />
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" width="100%" alt="divider" />
-</p>
-
 <h3 align="center">⚡ Tech Stack</h3>
 <p align="center"><sub>Organized by domain — web, software, hardware description & tools</sub></p>
 
