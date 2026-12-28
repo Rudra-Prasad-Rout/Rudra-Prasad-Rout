@@ -19,7 +19,7 @@
 
   <rect x="2" y="2" width="536" height="196" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5" />
   <text x="24" y="30" class="title">⚡ Live GitHub Activity</text>
-  <text x="516" y="30" text-anchor="end" class="sub">Updated Dec 28, 2026 05:42 UTC</text>
+  <text x="516" y="30" text-anchor="end" class="sub">Updated Dec 28, 2026 05:47 UTC</text>
   <line x1="20" y1="42" x2="520" y2="42" stroke="#1e293b" stroke-width="1" />
 
   <!-- Col 1: Total Contributions -->
@@ -41,5 +41,5 @@
   <!-- Col 3: Longest Streak & Public Repos -->
   <text x="445" y="102" text-anchor="middle" class="num">4</text>
   <text x="445" y="130" text-anchor="middle" class="lbl">Longest Streak</text>
-  <text x="445" y="150" text-anchor="middle" class="sub">4 Public Repos</text>
+  <text x="445" y="150" text-anchor="middle" class="sub">3 Public Repos</text>
 </svg>
