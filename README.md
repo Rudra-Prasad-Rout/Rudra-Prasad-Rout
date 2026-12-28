@@ -74,7 +74,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rudra-Prasad-Rout&theme=tokyonight&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8" height="190" alt="GitHub Streak" />
+  <img src="./assets/live-stats.svg" height="190" alt="Live GitHub Activity" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rudra-Prasad-Rout&layout=donut&langs_count=6&theme=tokyonight&hide_border=true&border_radius=12&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" height="190" alt="Top Languages" />
 </p>
 
