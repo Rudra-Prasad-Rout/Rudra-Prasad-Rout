@@ -15,12 +15,9 @@
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </p>
 
-<h3 align="center">🧑‍💻 About Me</h3>
-
+<!-- Custom Developer Bento Dashboard -->
 <p align="center">
-  🎓 Student at <b>ITER, SOA College</b>, Bhubaneswar<br/>
-  🛠️ <i>"I build things because I can't just leave them alone"</i><br/>
-  🌱 <b>Still currently learning:</b> Web Development (<code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>), <code>Python</code>, <code>Java</code> &amp; Digital Logic (<code>Verilog</code>)
+  <img src="./assets/dev-dashboard.svg" width="100%" alt="Rudra Developer Dashboard" />
 </p>
 
 <p align="center">
@@ -66,11 +63,7 @@
 </p>
 
 <h3 align="center">📊 GitHub Analytics</h3>
-<p align="center"><sub>3D contribution graph, live stats, coding streaks & language breakdown</sub></p>
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="96%" alt="3D Contribution Graph" />
-</p>
+<p align="center"><sub>Live stats, coding streaks & language breakdown</sub></p>
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Rudra-Prasad-Rout&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=12&margin-h=10" alt="GitHub Trophies" />
